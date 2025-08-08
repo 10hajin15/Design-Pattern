@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List - Pattern Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Todo List</h1>
+    <div id="filters">
+      <button class="filter-button active" data-filter="all">전체</button>
+      <button class="filter-button" data-filter="active">해야할 일</button>
+      <button class="filter-button" data-filter="completed">완료된 일</button>
+    </div>
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="할 일을 입력하세요" autocomplete="off" />
+      <button type="submit">추가</button>
+    </form>
+
+    <ul id="todo-list">
+
+    </ul>
+  </div>
+  <script type="module" src="mvc/view.js"></script>
+  <!-- <script type="module" src="mvp/app.js"></script> -->
+  <!-- <script type="module" src="mvvm/app.js"></script> -->
+</body>
+</html>
