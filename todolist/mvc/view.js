@@ -1,8 +1,7 @@
 import { TodoController } from "./controller.js";
 import { TodoModel } from "./model.js";
 
-
-class TodoView {
+export class TodoView {
   constructor() {
     this.model = new TodoModel();
     this.controller = new TodoController(this.model);
@@ -62,5 +61,3 @@ class TodoView {
     });
   }
 }
-
-new TodoView();
